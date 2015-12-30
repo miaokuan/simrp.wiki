@@ -1,6 +1,6 @@
 Welcome to the simrp wiki!
 
-报表结构定义：
+[报表结构定义](报表结构定义)
 
 [ // 报表 report
 
