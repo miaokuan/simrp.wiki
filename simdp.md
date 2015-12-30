@@ -1,15 +1,15 @@
 任务调度
 use simdp;
 
- CREATE TABLE `simdp_job` (
-  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
-  `freq` int(10) unsigned NOT NULL DEFAULT '0',
+` CREATE TABLE `simdp_job` (`
+  ``id` int(10) unsigned NOT NULL AUTO_INCREMENT,`
+  ``freq` int(10) unsigned NOT NULL DEFAULT '0',`
 
-  crontab // 运行周期
-  start_datetime
-  end_datetme
-  delay_time // 延迟启动时间（分钟）
-deadline // 最后完成时间
+  `crontab // 运行周期`
+  `start_datetime`
+  `end_datetme`
+  `delay_time // 延迟启动时间（分钟）`
+`deadline // 最后完成时间`
 
 
   `title` varchar(45) COLLATE utf8_unicode_ci NOT NULL DEFAULT '',
